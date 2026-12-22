@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import OrderBook from '@/components/OrderBook';
+import { MindMixSign } from '@/components/MindMixSign';
 import { suggestTick, tickOptions } from '@/lib/aggregate';
 import { loadSetting, saveSetting } from '@/lib/storage';
 import {
@@ -329,6 +330,10 @@ export default function Home() {
           rows={DISPLAY_ROWS}
           asset={activeAsset}
         />
+
+        <footer className="flex justify-center border-t border-line pt-6">
+          <MindMixSign />
+        </footer>
       </div>
     </main>
   );
